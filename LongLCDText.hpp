@@ -4,6 +4,7 @@
  * License:  MIT
  */
 
+#pragma once
 #ifndef LONG_LCD_TEXT_H
 #define LONG_LCD_TEXT_H
 
