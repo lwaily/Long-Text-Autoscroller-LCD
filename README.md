@@ -22,6 +22,8 @@ Library Manager.
  
 # About the LCD
 
+https://docs.sunfounder.com/projects/esp32-starter-kit/en/latest/components/component_i2c_lcd.html
+
 Every square is 5x8 dots so you can create custom characters.
 
 Diagram of the 16x2 LCD:
