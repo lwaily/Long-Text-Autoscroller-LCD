@@ -8,6 +8,7 @@ even wrapping back up to the first line when the second line was filled up
 display 16 at once). So this file attempts to fix that issue such that with
 autoscroll n > 40 characters can be displayed on the LCD without moving down to
 the next line.
+I couldn't find any library online so I made this one.
 
 # IDE
 
