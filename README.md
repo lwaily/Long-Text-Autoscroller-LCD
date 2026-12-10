@@ -10,6 +10,8 @@ autoscroll n > 40 characters can be displayed on the LCD without moving down to
 the next line.
 I couldn't find any library online so I made this one.
 
+**Note:** Define your LCD object in your sketch. See test file as an example.
+
 # IDE
 
 I used the Arduino IDE and downloaded the necessary libraries from the Arduino
@@ -34,5 +36,3 @@ Diagram of the 16x2 LCD:
 |••••••••••••••••|
 +----------------+
 ```
-
-**Note:** Define your LCD object in your sketch. See test file as an example.
