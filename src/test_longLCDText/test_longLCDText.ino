@@ -31,7 +31,7 @@ void loop() {
 
     int status = printLong(lcd, longMessage1);
 
-    delay(1000);
+    delay(500);
 
     status = printLong(lcd, longMessage2);
     

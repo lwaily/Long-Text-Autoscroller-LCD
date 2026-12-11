@@ -66,5 +66,7 @@ int printLong(LiquidCrystal_I2C& lcd, char* longMsg) {
     delay(1000);
     lcd.noAutoscroll();
 
+    lcd.clear();
+
     return 0;
 }
