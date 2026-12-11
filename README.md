@@ -21,6 +21,11 @@ Library Manager.
 
 1. The `Wire.h` library is used for I2C communication, e.g., `delay()`. See https://docs.arduino.cc/language-reference/en/functions/communication/wire/
 2. The `LiquidCrystal_I2C.h` library from the Arduino Library Manager (by either Marco Shwartz or Frank de Brabander), used for driving the LCD with functions like `print`, etc. I believe it is this library: https://github.com/fdebrabander/Arduino-LiquidCrystal-I2C-library
+**If you are trying to adapt the function to work with another library other
+than `LiquidCrystal_I2C`, you may do so but the real challenge with building
+the function, for me, was careful placement of the `noAutoscroll()`s, clears,
+delays, etc., so try to copy the placement of those while using functions 
+from another library to talk with your LCD.``**
  
 # About the LCD
 
